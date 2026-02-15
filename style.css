@@ -1,0 +1,115 @@
+/* Universal selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;   /* HEX - light grey */
+    padding: 20px;
+}
+
+/* Main Heading */
+.mainHeading {
+    text-align: center;
+    color: rgb(25, 50, 120);   /* RGB - deep blue */
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.subText {
+    text-align: center;
+    color: #555555;   /* HEX - grey */
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+.nav {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(52, 90, 200);  /* RGB */
+    padding: 8px 16px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.nav a:hover {
+    background-color: #1e3a8a;   /* HEX - darker blue */
+}
+
+/* Section Box */
+.section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;   /* HEX */
+}
+
+/* Section Headings */
+h2 {
+    background-color: #345ac8;   /* HEX */
+    color: white;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+p {
+    margin: 8px 0;
+    line-height: 1.6;
+    color: rgb(60, 60, 60);   /* RGB */
+}
+
+/* Image */
+img {
+    margin-top: 10px;
+    border: 3px solid rgb(52, 90, 200);   /* RGB */
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #cccccc;   /* HEX */
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(52, 90, 200);   /* RGB */
+    color: white;
+}
+
+/* Form */
+input {
+    padding: 6px;
+    margin: 5px 0;
+}
+
+/* Buttons */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #345ac8;   /* HEX */
+    color: white;
+    border: none;
+    padding: 6px 14px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: rgb(25, 50, 120);   /* RGB */
+}
+
+
